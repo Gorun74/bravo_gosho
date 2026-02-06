@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="sr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bravo Gosho</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+    <h1>Bravo Gosho 🎉</h1>
+
+    <button id="btn">Pokreni zastavu</button>
+
+    <div class="stage" aria-label="Zastava">
+      <div class="pole"></div>
+
+      <div class="flag" id="flag">
+        <div class="flag-text">bravo Gosho</div>
+      </div>
+    </div>
+
+    <p class="hint">Klikni dugme → zastava maše.</p>
+  </main>
+
+  <script>
+    const btn = document.getElementById("btn");
+    const flag = document.getElementById("flag");
+
+    btn.addEventListener("click", () => {
+      flag.classList.toggle("wave");
+      btn.textContent = flag.classList.contains("wave") ? "Zaustavi" : "Pokreni zastavu";
+    });
+  </script>
+</body>
+</html>
